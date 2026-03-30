@@ -1,0 +1,875 @@
+<html lang="ko" class="scroll-smooth" vid="0"><head vid="1">
+    <meta charset="UTF-8" vid="2">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" vid="3">
+    <title vid="4">창업서치 AI</title>
+    
+    
+    <link rel="stylesheet" as="style" crossorigin="" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" vid="5">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" vid="6">
+    
+    
+    <script src="https://cdn.tailwindcss.com/3.4.17" vid="7"></script>
+    
+    
+    <script src="https://unpkg.com/@phosphor-icons/web" vid="8"></script>
+
+    <script vid="9">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', 'Inter', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: '#0A1628',
+                        body: '#374151',
+                        cyan: {
+                            DEFAULT: '#00E5CC',
+                            hover: '#00C9B3',
+                            light: '#E6FCFA'
+                        },
+                        mint: {
+                            DEFAULT: '#10B981',
+                            dark: '#059669'
+                        },
+                        darkbg: '#0F172A'
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 20px rgba(0, 229, 204, 0.4)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style vid="10">
+        body { font-family: 'Pretendard', sans-serif; color: #374151; }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gradient-mint {
+            background: linear-gradient(135deg, #00E5CC 0%, #10B981 100%);
+        }
+        .text-gradient-mint {
+            background: linear-gradient(135deg, #00E5CC 0%, #10B981 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-white w-full h-full antialiased overflow-x-hidden" vid="11">
+
+    
+    <header class="fixed top-0 w-full bg-white z-50 border-b border-gray-200" vid="12">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between" vid="13">
+            <div class="flex items-center gap-2 cursor-pointer" vid="14">
+                <div class="w-8 h-8 rounded-lg bg-cyan flex items-center justify-center text-white" vid="15">
+                    <i class="ph-fill ph-sparkle text-xl" vid="16"></i>
+                </div>
+                <span class="text-xl font-bold text-navy tracking-tight" vid="17">창업서치 <span class="text-cyan" vid="18">AI</span></span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-navy" vid="19">
+                <a href="#solutions" class="hover:text-cyan transition-colors" vid="20">서비스 소개</a>
+                <a href="#z-spi" class="hover:text-cyan transition-colors" vid="21">데이터 분석</a>
+                <a href="#testimonials" class="hover:text-cyan transition-colors" vid="22">성공 사례</a>
+                <a href="#pricing" class="hover:text-cyan transition-colors" vid="23">요금제</a>
+            </nav>
+
+            <div class="flex items-center gap-4" vid="24">
+                <button class="hidden md:block text-sm font-medium text-navy hover:text-cyan transition-colors" vid="25">로그인</button>
+                <button class="bg-navy text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-gray-800 transition-colors" vid="26">시작하기</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="w-full" vid="27">
+        
+        <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-to-b from-[#F0FCFA] to-white" vid="28">
+            
+            <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-cyan/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" vid="29"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 relative z-10" vid="30">
+                <div class="grid lg:grid-cols-2 gap-16 items-center" vid="31">
+                    
+                    
+                    <div class="max-w-2xl" vid="32">
+                        <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-gray-100 mb-8" vid="33">
+                            <div class="w-2 h-2 rounded-full bg-cyan animate-pulse" vid="34"></div>
+                            <span class="text-sm font-semibold text-gray-700" vid="35">2026년 실시간 공고 데이터 업데이트 완료</span>
+                        </div>
+                        
+                        <h1 class="text-5xl lg:text-6xl font-bold text-navy leading-[1.2] mb-6 tracking-tight" vid="36">
+                            508개 정부지원사업,<br vid="37">
+                            AI가 3분 만에 당신의<br vid="38">
+                            <span class="text-cyan" vid="39">Top 10을 찾아드립니다</span>
+                        </h1>
+                        
+                        <p class="text-lg text-gray-600 mb-10 leading-relaxed max-w-xl" vid="40">
+                            매년 3조 4,645억 원의 창업지원 예산이 풀립니다. 118만 명이 신청하지만 탐색에 평균 40~80시간 소요. 창업서치 AI가 선정 확률이 가장 높은 프로그램을 즉시 매칭합니다.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row gap-4" vid="41">
+                            <button class="bg-cyan hover:bg-cyan-hover text-white font-bold py-4 px-8 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-cyan/30" vid="42">
+                                무료로 매칭 시작하기
+                                <i class="ph-bold ph-arrow-right text-lg" vid="43"></i>
+                            </button>
+                            <button class="bg-white border border-gray-200 hover:border-gray-300 text-gray-700 font-semibold py-4 px-8 rounded-xl transition-all" vid="44">
+                                서비스 가이드 보기
+                            </button>
+                        </div>
+                    </div>
+
+                    
+                    <div class="relative w-full max-w-lg mx-auto lg:ml-auto" vid="45">
+                        
+                        <div class="absolute -top-6 left-8 bg-white rounded-xl shadow-lg border border-gray-50 p-4 flex items-center gap-3 z-20 w-64" vid="46">
+                            <div class="w-10 h-10 rounded-full bg-cyan-light flex items-center justify-center text-cyan" vid="47">
+                                <i class="ph-fill ph-check-circle text-2xl" vid="48"></i>
+                            </div>
+                            <div vid="49">
+                                <p class="text-xs text-gray-400 font-bold tracking-wider mb-0.5 inter" vid="50">AI PREDICTION</p>
+                                <p class="text-sm font-bold text-navy" vid="51">선정 가능성: <span class="text-cyan" vid="52">매우 높음</span></p>
+                            </div>
+                        </div>
+
+                        
+                        <div class="bg-white rounded-[2rem] shadow-2xl border border-gray-100 p-8 relative z-10 w-full mt-4" vid="53">
+                            <div class="flex items-center justify-between mb-6" vid="54">
+                                <span class="bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1.5 rounded-md tracking-wider inter" vid="55">TOP RECOMMENDATION</span>
+                                <span class="text-cyan font-bold text-sm flex items-center gap-1 inter" vid="56"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="57"></div> 98% Match</span>
+                            </div>
+                            
+                            <h3 class="text-2xl font-bold text-navy mb-3" vid="58">2026년 글로벌 팁스(TIPS)</h3>
+                            <p class="text-gray-500 text-sm mb-6 leading-relaxed" vid="59">
+                                해외 진출 역량이 뛰어난 유망 스타트업을 선발하여 민간 투자와 정부 자금을 연계 지원합니다.
+                            </p>
+                            
+                            <div class="grid grid-cols-2 gap-4 mb-6" vid="60">
+                                <div class="bg-gray-50 rounded-xl p-4" vid="61">
+                                    <p class="text-xs text-gray-400 font-bold mb-1 inter" vid="62">MAX BUDGET</p>
+                                    <p class="text-xl font-bold text-navy" vid="63">5.0억원</p>
+                                </div>
+                                <div class="bg-gray-50 rounded-xl p-4" vid="64">
+                                    <p class="text-xs text-gray-400 font-bold mb-1 inter" vid="65">DEADLINE</p>
+                                    <p class="text-xl font-bold text-navy" vid="66">D-12</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex flex-wrap gap-2 mb-8" vid="67">
+                                <span class="text-xs text-gray-500 bg-white border border-gray-200 px-3 py-1.5 rounded-full" vid="68">#수출유망</span>
+                                <span class="text-xs text-gray-500 bg-white border border-gray-200 px-3 py-1.5 rounded-full" vid="69">#R&amp;D</span>
+                                <span class="text-xs text-gray-500 bg-white border border-gray-200 px-3 py-1.5 rounded-full" vid="70">#전국단위</span>
+                            </div>
+                            
+                            <button class="w-full bg-cyan hover:bg-cyan-hover text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-colors" vid="71">
+                                공고 상세 확인하기
+                                <i class="ph-bold ph-arrow-right" vid="72"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="max-w-7xl mx-auto px-6 mt-24" vid="73">
+                <div class="border-t border-gray-200 pt-8 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8" vid="74">
+                    <div class="flex flex-wrap gap-12 lg:gap-20" vid="75">
+                        <div vid="76">
+                            <p class="text-3xl font-bold text-navy mb-1 inter" vid="77">508개</p>
+                            <p class="text-sm text-gray-500" vid="78">지원 프로그램</p>
+                        </div>
+                        <div vid="79">
+                            <p class="text-3xl font-bold text-navy mb-1 inter" vid="80">3.4조 원</p>
+                            <p class="text-sm text-gray-500" vid="81">지원 총 예산</p>
+                        </div>
+                        <div vid="82">
+                            <p class="text-3xl font-bold text-navy mb-1 inter" vid="83">180초</p>
+                            <p class="text-sm text-gray-500" vid="84">평균 매칭 시간</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-3 bg-white px-5 py-3 rounded-full border border-gray-100 shadow-sm" vid="85">
+                        <div class="flex -space-x-2" vid="86">
+                            <div class="w-8 h-8 rounded-full bg-[#4285F4] text-white flex items-center justify-center text-xs font-bold border-2 border-white" vid="87">K</div>
+                            <div class="w-8 h-8 rounded-full bg-[#7B61FF] text-white flex items-center justify-center text-xs font-bold border-2 border-white" vid="88">S</div>
+                            <div class="w-8 h-8 rounded-full bg-[#0F172A] text-white flex items-center justify-center text-xs font-bold border-2 border-white" vid="89">+12</div>
+                        </div>
+                        <span class="text-sm font-medium text-gray-600" vid="90">오늘 1,240명이 매칭되었습니다</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="py-24 bg-slate-50 relative" vid="91">
+            <div class="max-w-7xl mx-auto px-6" vid="92">
+                <div class="text-center mb-16" vid="93">
+                    <span class="inline-block bg-cyan-light text-cyan text-xs font-bold px-4 py-1.5 rounded-full tracking-wider inter mb-4" vid="94">STARTUP LIFECYCLE</span>
+                    <h2 class="text-4xl font-bold text-navy mb-4" vid="95">창업 8주기 — 아이디어부터 피닉스까지</h2>
+                    <p class="text-lg text-gray-500" vid="96">당신은 지금 어느 단계인가요?</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16" vid="97">
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="98">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="99">01</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="100">
+                            <i class="ph-fill ph-lightbulb text-xl" vid="101"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="102">예비창업기</h3>
+                        <ul class="space-y-3 relative z-10" vid="103">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="104"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="105"></div>MVP 검증</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="106"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="107"></div>고객 인터뷰</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="108"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="109"></div>IP 확보</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="110">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="111">02</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="112">
+                            <i class="ph-fill ph-rocket-launch text-xl" vid="113"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="114">초창업기</h3>
+                        <ul class="space-y-3 relative z-10" vid="115">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="116"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="117"></div>PoC</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="118"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="119"></div>법인 설립</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="120"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="121"></div>액셀러레이터 매칭</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="122">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="123">03</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="124">
+                            <i class="ph-fill ph-trend-up text-xl" vid="125"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="126">도약기</h3>
+                        <ul class="space-y-3 relative z-10" vid="127">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="128"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="129"></div>매출 발생</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="130"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="131"></div>R&amp;D</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="132"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="133"></div>투자 유치</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="134">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="135">04</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="136">
+                            <i class="ph-fill ph-chart-line-up text-xl" vid="137"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="138">성장기</h3>
+                        <ul class="space-y-3 relative z-10" vid="139">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="140"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="141"></div>해외 거래</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="142"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="143"></div>Series A</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="144">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="145">05</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="146">
+                            <i class="ph-fill ph-arrows-out text-xl" vid="147"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="148">확장기</h3>
+                        <ul class="space-y-3 relative z-10" vid="149">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="150"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="151"></div>Series C+</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="152"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="153"></div>인증·표준</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="154"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="155"></div>ESG</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="156">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="157">06</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="158">
+                            <i class="ph-fill ph-buildings text-xl" vid="159"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="160">재도약기</h3>
+                        <ul class="space-y-3 relative z-10" vid="161">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="162"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="163"></div>IPO 준비</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="164"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="165"></div>M&amp;A</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="166"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="167"></div>상장 시뮬레이션</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 relative overflow-hidden group hover:border-cyan transition-colors" vid="168">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-gray-50 inter" vid="169">07</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-light text-cyan flex items-center justify-center mb-6 relative z-10" vid="170">
+                            <i class="ph-fill ph-globe-hemisphere-west text-xl" vid="171"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="172">글로벌화</h3>
+                        <ul class="space-y-3 relative z-10" vid="173">
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="174"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="175"></div>현지 법인</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="176"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="177"></div>해외 VC</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-600" vid="178"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="179"></div>규제 대응</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-[#E6FCFA] rounded-2xl p-6 shadow-sm border border-cyan/20 relative overflow-hidden group" vid="180">
+                        <span class="absolute top-4 right-6 text-6xl font-black text-cyan/10 inter" vid="181">08</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan text-white flex items-center justify-center mb-6 relative z-10" vid="182">
+                            <i class="ph-fill ph-magic-wand text-xl" vid="183"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-4 relative z-10" vid="184">피닉스</h3>
+                        <ul class="space-y-3 relative z-10" vid="185">
+                            <li class="flex items-center gap-2 text-sm text-gray-700" vid="186"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="187"></div>자산 가치 평가</li>
+                            <li class="flex items-center gap-2 text-sm text-gray-700" vid="188"><div class="w-1.5 h-1.5 rounded-full bg-cyan" vid="189"></div>재도전</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center flex flex-col items-center" vid="190">
+                    <p class="text-lg font-semibold text-gray-700 mb-8" vid="191">"아이디어부터 글로벌, 그리고 재도전까지 — <span class="text-cyan" vid="192">8단계 전 생애</span>를 설계합니다"</p>
+                    <button class="bg-white border border-gray-200 hover:border-cyan hover:text-cyan text-navy font-bold py-3 px-8 rounded-full flex items-center gap-2 transition-colors shadow-sm" vid="193">
+                        내 단계 진단하기
+                        <i class="ph-bold ph-arrow-right" vid="194"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="py-24 bg-darkbg relative overflow-hidden" vid="195">
+            
+            <div class="absolute inset-0 z-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 40px 40px;" vid="196"></div>
+            
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-2xl h-64 bg-cyan/10 blur-[100px] rounded-full z-0" vid="197"></div>
+
+            <div class="max-w-7xl mx-auto px-6 relative z-10" vid="198">
+                <div class="text-center mb-16" vid="199">
+                    <span class="inline-block text-cyan text-sm font-bold tracking-widest uppercase mb-4 inter" vid="200">CURRENT PROBLEMS</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-white" vid="201">이런 문제, <span class="text-cyan" vid="202">익숙하시죠?</span></h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6" vid="203">
+                    
+                    <div class="bg-white rounded-3xl p-8 lg:p-10 relative overflow-hidden" vid="204">
+                        <div class="flex justify-between items-start mb-8" vid="205">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-light flex items-center justify-center text-cyan" vid="206">
+                                <i class="ph-bold ph-magnifying-glass text-2xl" vid="207"></i>
+                            </div>
+                            <span class="text-6xl font-black text-gray-50 outline-text inter" style="-webkit-text-stroke: 1px #E5E7EB; color: transparent;" vid="208">01</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-6 leading-snug" vid="209">508개 프로그램,<br vid="210">어디서부터 찾아야 할지 모른다</h3>
+                        <ul class="space-y-4 mb-10" vid="211">
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="212"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="213"></div>111개 기관이 508개 프로그램을 운영합니다.</li>
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="214"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="215"></div>K-Startup, BizInfo 등 포털만 4개.</li>
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="216"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="217"></div>적합한 프로그램을 찾는 데 평균 40~80시간.</li>
+                        </ul>
+                        <div class="pt-6 border-t border-gray-100" vid="218">
+                            <p class="text-cyan font-semibold italic" vid="219">"그 사이 마감은 지나갑니다."</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-white rounded-3xl p-8 lg:p-10 relative overflow-hidden" vid="220">
+                        <div class="flex justify-between items-start mb-8" vid="221">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-light flex items-center justify-center text-cyan" vid="222">
+                                <i class="ph-bold ph-file-text text-2xl" vid="223"></i>
+                            </div>
+                            <span class="text-6xl font-black text-gray-50 outline-text inter" style="-webkit-text-stroke: 1px #E5E7EB; color: transparent;" vid="224">02</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-6 leading-snug" vid="225">사업계획서 외주비 150만 원,<br vid="226">선정률은 30%</h3>
+                        <ul class="space-y-4 mb-10" vid="227">
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="228"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="229"></div>직접 쓰자니 막막하고, 외주는 평균 150만 원.</li>
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="230"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="231"></div>선정률은 30%대. 떨어지면 비용은 그대로 소멸합니다.</li>
+                        </ul>
+                        <div class="mt-auto" vid="232">
+                            <div class="flex justify-between text-xs font-bold mb-2 inter" vid="233">
+                                <span class="text-cyan" vid="234">30%</span>
+                                <span class="text-gray-400" vid="235">SUCCESS RATE</span>
+                            </div>
+                            <div class="w-full bg-gray-100 h-2 rounded-full overflow-hidden" vid="236">
+                                <div class="bg-cyan h-full w-[30%] rounded-full" vid="237"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-white rounded-3xl p-8 lg:p-10 relative overflow-hidden" vid="238">
+                        <div class="flex justify-between items-start mb-8" vid="239">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-light flex items-center justify-center text-cyan" vid="240">
+                                <i class="ph-bold ph-trend-down text-2xl" vid="241"></i>
+                            </div>
+                            <span class="text-6xl font-black text-gray-50 outline-text inter" style="-webkit-text-stroke: 1px #E5E7EB; color: transparent;" vid="242">03</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-6 leading-snug" vid="243">실패하면<br vid="244">모든 것이 사라진다</h3>
+                        <ul class="space-y-4" vid="245">
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="246"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="247"></div>매년 98.6만 개 기업이 폐업합니다.</li>
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="248"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="249"></div>기술, IP, 데이터, 인력은 시장에서 소멸됩니다.</li>
+                            <li class="flex items-start gap-3 text-gray-600 leading-relaxed" vid="250"><div class="w-1.5 h-1.5 rounded-full bg-cyan mt-2 shrink-0" vid="251"></div>연간 <strong vid="252">약 2~4조 원</strong>의 자산이 버려집니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="solutions" class="py-24 bg-white" vid="253">
+            <div class="max-w-7xl mx-auto px-6" vid="254">
+                <div class="text-center mb-16" vid="255">
+                    <span class="inline-flex items-center gap-1 bg-cyan-light text-cyan text-xs font-bold px-4 py-1.5 rounded-full tracking-wider inter mb-4" vid="256">
+                        <i class="ph-fill ph-sparkle" vid="257"></i> THE SOLUTION
+                    </span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-navy mb-6 tracking-tight" vid="258">창업서치가 <span class="text-cyan" vid="259">해결합니다</span></h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed" vid="260">복잡한 정부 지원 사업부터 창업 전 주기 관리까지,<br vid="261">데이터로 증명하는 압도적인 성공률을 경험하세요.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8" vid="262">
+                    
+                    <div class="bg-white border border-gray-100 rounded-[2rem] p-10 shadow-soft hover:-translate-y-1 transition-transform duration-300" vid="263">
+                        <div class="flex justify-between items-start mb-8" vid="264">
+                            <div class="w-14 h-14 rounded-2xl bg-cyan-light flex items-center justify-center text-cyan shadow-inner" vid="265">
+                                <i class="ph-fill ph-cpu text-3xl" vid="266"></i>
+                            </div>
+                            <span class="text-5xl font-black text-gray-100 inter" vid="267">01</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-4" vid="268">정책 인지 자동화</h3>
+                        <p class="text-gray-600 leading-relaxed" vid="269">
+                            508개 프로그램의 심사 기준을 온톨로지로 구조화. 당신의 업종·지역·업력·매출을 실시간 대조하여 선정 확률이 가장 높은 프로그램 <strong class="text-navy" vid="270">Top 10</strong>을 자동 매칭합니다.
+                        </p>
+                    </div>
+
+                    
+                    <div class="bg-white border border-gray-100 rounded-[2rem] p-10 shadow-soft hover:-translate-y-1 transition-transform duration-300" vid="271">
+                        <div class="flex justify-between items-start mb-8" vid="272">
+                            <div class="w-14 h-14 rounded-2xl bg-cyan-light flex items-center justify-center text-cyan shadow-inner" vid="273">
+                                <i class="ph-fill ph-chart-line-up text-3xl" vid="274"></i>
+                            </div>
+                            <span class="text-5xl font-black text-gray-100 inter" vid="275">02</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-4" vid="276">전주기 시뮬레이터</h3>
+                        <p class="text-gray-600 leading-relaxed" vid="277">
+                            아이디어 발굴부터 IPO, 피닉스(재도전)까지 <strong class="text-navy" vid="278">8주기 전체</strong>의 핵심 KPI와 자금 흐름을 예측·설계합니다. 데이터 기반의 의사결정 시나리오를 제공합니다.
+                        </p>
+                    </div>
+
+                    
+                    <div class="bg-white border border-gray-100 rounded-[2rem] p-10 shadow-soft hover:-translate-y-1 transition-transform duration-300" vid="279">
+                        <div class="flex justify-between items-start mb-8" vid="280">
+                            <div class="w-14 h-14 rounded-2xl bg-cyan-light flex items-center justify-center text-cyan shadow-inner" vid="281">
+                                <i class="ph-fill ph-shield-check text-3xl" vid="282"></i>
+                            </div>
+                            <span class="text-5xl font-black text-gray-100 inter" vid="283">03</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-4" vid="284">피닉스 데이터 해자</h3>
+                        <p class="text-gray-600 leading-relaxed" vid="285">
+                            실패 원인·패턴 데이터와 잔존 자산을 구조화하여 AI 성공 예측 모델을 강화하고, 폐업 자산의 승계 매칭 시장을 선점합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="py-24 bg-slate-50" vid="286">
+            <div class="max-w-7xl mx-auto px-6" vid="287">
+                <div class="text-center mb-16" vid="288">
+                    <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4" vid="289">창업자에게 필요한 모든 기능</h2>
+                    <p class="text-gray-500" vid="290">탐색부터 합격까지, 한 곳에서 완벽하게 해결하세요.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" vid="291">
+                    
+                    <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:shadow-md transition-shadow" vid="292">
+                        <div class="w-12 h-12 rounded-xl border border-gray-200 flex items-center justify-center text-navy mb-6" vid="293">
+                            <i class="ph-bold ph-database text-2xl" vid="294"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3" vid="295">통합 정부지원사업 DB</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed" vid="296">
+                            K-Startup, 기업마당 등 흩어져 있는 전 부처의 지원사업 공고를 실시간으로 한곳에 모아 보여줍니다.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:shadow-md transition-shadow" vid="297">
+                        <div class="w-12 h-12 rounded-xl border border-gray-200 flex items-center justify-center text-navy mb-6" vid="298">
+                            <i class="ph-bold ph-sliders-horizontal text-2xl" vid="299"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3" vid="300">초정밀 맞춤형 필터</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed" vid="301">
+                            업력, 지역, 매출액, 기술분야는 물론 대표자 성별, 청년 여부 등 디테일한 조건으로 완벽한 필터링을 제공합니다.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:shadow-md transition-shadow" vid="302">
+                        <div class="w-12 h-12 rounded-xl border border-gray-200 flex items-center justify-center text-navy mb-6" vid="303">
+                            <i class="ph-bold ph-chart-pie-slice text-2xl" vid="304"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3" vid="305">합격률 예측 시뮬레이터</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed" vid="306">
+                            과거 합격 기업들의 스펙 데이터를 기반으로 우리 회사의 현재 합격 가능성을 %로 직관적으로 알려줍니다.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:shadow-md transition-shadow" vid="307">
+                        <div class="w-12 h-12 rounded-xl border border-gray-200 flex items-center justify-center text-navy mb-6" vid="308">
+                            <i class="ph-bold ph-book-open-text text-2xl" vid="309"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3" vid="310">사업계획서 작성 가이드</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed" vid="311">
+                            각 사업별 합격 사업계획서의 목차 구조와 필수 작성 포인트를 분석하여 템플릿 형태로 제공합니다.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:shadow-md transition-shadow" vid="312">
+                        <div class="w-12 h-12 rounded-xl border border-gray-200 flex items-center justify-center text-navy mb-6" vid="313">
+                            <i class="ph-bold ph-bell-ringing text-2xl" vid="314"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3" vid="315">스마트 마감일 알림</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed" vid="316">
+                            관심 사업으로 등록한 공고의 마감일 D-7, D-3, D-1에 카카오톡 알림을 발송하여 기회를 놓치지 않게 합니다.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:shadow-md transition-shadow" vid="317">
+                        <div class="w-12 h-12 rounded-xl border border-gray-200 flex items-center justify-center text-navy mb-6" vid="318">
+                            <i class="ph-bold ph-users-three text-2xl" vid="319"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3" vid="320">창업자 익명 커뮤니티</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed" vid="321">
+                            같은 사업을 준비하는 대표님들과 실시간으로 정보를 교류하고 평가위원 후기를 나눌 수 있습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="z-spi" class="py-24 bg-white border-b border-gray-100 overflow-hidden" vid="322">
+            <div class="max-w-7xl mx-auto px-6" vid="323">
+                <div class="text-center mb-16" vid="324">
+                    <span class="inline-block bg-[#0A1628] text-cyan text-xs font-bold px-4 py-1.5 rounded-full tracking-wider inter mb-4" vid="325">Z-SPI™ SCORE</span>
+                    <h2 class="text-4xl font-bold text-navy mb-6 tracking-tight" vid="326">당신의 <span class="text-cyan" vid="327">AI 성공 예측 지수</span></h2>
+                    <p class="text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed" vid="328">
+                        ZINO Success Prediction Index (Z-SPI™)는 과거 합격 기업 12,000개의 데이터를 학습한 AI가 예측하는 당신의 선정 가능성입니다.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-16 items-center" vid="329">
+                    
+                    <div class="bg-slate-50 rounded-[2.5rem] p-10 flex flex-col items-center justify-center relative shadow-inner border border-gray-200/50" vid="330">
+                        <div class="absolute top-6 left-6 text-navy font-bold text-lg inter" vid="331">Z-SPI™</div>
+                        <div class="absolute top-6 right-6 text-right" vid="332">
+                            <span class="text-xs text-gray-500 font-bold inter block" vid="333">OVERALL SCORE</span>
+                            <span class="text-3xl font-black text-cyan inter block" vid="334">84<span class="text-xl text-gray-400" vid="335">/100</span></span>
+                        </div>
+                        
+                        
+                        <div class="relative w-72 h-72 mt-12 mb-4" vid="336">
+                            
+                            <span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-6 text-sm font-bold text-navy" vid="337">기술성</span>
+                            <span class="absolute top-1/4 right-0 translate-x-6 text-sm font-bold text-gray-600" vid="338">시장성</span>
+                            <span class="absolute bottom-1/4 right-0 translate-x-6 text-sm font-bold text-gray-600" vid="339">성장성</span>
+                            <span class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-6 text-sm font-bold text-gray-600" vid="340">재무 건전성</span>
+                            <span class="absolute bottom-1/4 left-0 -translate-x-6 text-sm font-bold text-gray-600" vid="341">팀 역량</span>
+                            <span class="absolute top-1/4 left-0 -translate-x-6 text-sm font-bold text-gray-600" vid="342">사업성</span>
+
+                            <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-md" vid="343">
+                                
+                                <polygon points="100,10 180,55 180,145 100,190 20,145 20,55" fill="none" stroke="#E5E7EB" stroke-width="1" vid="344"></polygon>
+                                <polygon points="100,32 160,67 160,133 100,168 40,133 40,67" fill="none" stroke="#E5E7EB" stroke-width="1" vid="345"></polygon>
+                                <polygon points="100,55 140,78 140,122 100,145 60,122 60,78" fill="none" stroke="#E5E7EB" stroke-width="1" vid="346"></polygon>
+                                <polygon points="100,77 120,89 120,111 100,123 80,111 80,89" fill="none" stroke="#E5E7EB" stroke-width="1" vid="347"></polygon>
+                                
+                                
+                                <line x1="100" y1="100" x2="100" y2="10" stroke="#E5E7EB" stroke-width="1" vid="348"></line>
+                                <line x1="100" y1="100" x2="180" y2="55" stroke="#E5E7EB" stroke-width="1" vid="349"></line>
+                                <line x1="100" y1="100" x2="180" y2="145" stroke="#E5E7EB" stroke-width="1" vid="350"></line>
+                                <line x1="100" y1="100" x2="100" y2="190" stroke="#E5E7EB" stroke-width="1" vid="351"></line>
+                                <line x1="100" y1="100" x2="20" y2="145" stroke="#E5E7EB" stroke-width="1" vid="352"></line>
+                                <line x1="100" y1="100" x2="20" y2="55" stroke="#E5E7EB" stroke-width="1" vid="353"></line>
+
+                                
+                                <polygon points="100,25 150,60 170,140 100,150 40,130 30,60" fill="rgba(0, 229, 204, 0.3)" stroke="#00E5CC" stroke-width="2.5" vid="354"></polygon>
+                                
+                                
+                                <circle cx="100" cy="25" r="4" fill="#00E5CC" vid="355"></circle>
+                                <circle cx="150" cy="60" r="4" fill="#00E5CC" vid="356"></circle>
+                                <circle cx="170" cy="140" r="4" fill="#00E5CC" vid="357"></circle>
+                                <circle cx="100" cy="150" r="4" fill="#00E5CC" vid="358"></circle>
+                                <circle cx="40" cy="130" r="4" fill="#00E5CC" vid="359"></circle>
+                                <circle cx="30" cy="60" r="4" fill="#00E5CC" vid="360"></circle>
+                            </svg>
+                        </div>
+                    </div>
+
+                    
+                    <div vid="361">
+                        <h3 class="text-2xl font-bold text-navy mb-8" vid="362">AI 추천 액션 플랜</h3>
+                        <div class="space-y-6" vid="363">
+                            
+                            <div class="flex gap-5 items-start group cursor-pointer" vid="364">
+                                <div class="w-12 h-12 rounded-2xl bg-cyan text-white flex items-center justify-center shrink-0 shadow-glow" vid="365">
+                                    <i class="ph-bold ph-target text-2xl" vid="366"></i>
+                                </div>
+                                <div class="bg-gray-50 rounded-2xl p-5 flex-1 border border-gray-100 group-hover:border-cyan transition-colors" vid="367">
+                                    <h4 class="font-bold text-navy text-lg mb-1 flex items-center justify-between" vid="368">
+                                        ZINO Match
+                                        <i class="ph-bold ph-arrow-right text-gray-400 group-hover:text-cyan" vid="369"></i>
+                                    </h4>
+                                    <p class="text-navy font-medium mb-1" vid="370">내 스펙에 딱 맞는 지원사업 찾기</p>
+                                    <p class="text-sm text-gray-500" vid="371">AI가 508개 프로그램 중 Top 10 추천</p>
+                                </div>
+                            </div>
+                            
+                            
+                            <div class="flex gap-5 items-start group cursor-pointer" vid="372">
+                                <div class="w-12 h-12 rounded-2xl bg-[#0A1628] text-white flex items-center justify-center shrink-0" vid="373">
+                                    <i class="ph-bold ph-pen-nib text-2xl" vid="374"></i>
+                                </div>
+                                <div class="bg-gray-50 rounded-2xl p-5 flex-1 border border-gray-100 group-hover:border-navy transition-colors" vid="375">
+                                    <h4 class="font-bold text-navy text-lg mb-1 flex items-center justify-between" vid="376">
+                                        ZINO Plan
+                                        <i class="ph-bold ph-arrow-right text-gray-400 group-hover:text-navy" vid="377"></i>
+                                    </h4>
+                                    <p class="text-navy font-medium mb-1" vid="378">합격 가능성 높은 사업계획서 작성</p>
+                                    <p class="text-sm text-gray-500" vid="379">과거 합격 사례 기반 템플릿 제공</p>
+                                </div>
+                            </div>
+
+                            
+                            <div class="flex gap-5 items-start group cursor-pointer" vid="380">
+                                <div class="w-12 h-12 rounded-2xl bg-gray-200 text-gray-600 flex items-center justify-center shrink-0" vid="381">
+                                    <i class="ph-bold ph-users text-2xl" vid="382"></i>
+                                </div>
+                                <div class="bg-gray-50 rounded-2xl p-5 flex-1 border border-gray-100 group-hover:border-gray-300 transition-colors" vid="383">
+                                    <h4 class="font-bold text-navy text-lg mb-1 flex items-center justify-between" vid="384">
+                                        ZINO Share
+                                        <i class="ph-bold ph-arrow-right text-gray-400 group-hover:text-gray-600" vid="385"></i>
+                                    </h4>
+                                    <p class="text-navy font-medium mb-1" vid="386">성공한 창업자들의 노하우 배우기</p>
+                                    <p class="text-sm text-gray-500" vid="387">익명 커뮤니티에서 정보 공유</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="mt-8 bg-white border-2 border-cyan text-cyan font-bold py-3 px-8 rounded-full flex items-center gap-2 hover:bg-cyan hover:text-white transition-colors" vid="388">
+                            내 Z-SPI 점수 확인하기
+                            <i class="ph-bold ph-arrow-right" vid="389"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="pricing" class="py-24 bg-slate-50 relative" vid="390">
+            <div class="max-w-7xl mx-auto px-6" vid="391">
+                <div class="text-center mb-16" vid="392">
+                    <span class="inline-block text-cyan text-sm font-bold tracking-widest uppercase mb-4 inter" vid="393">PRICING</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-navy mb-4 tracking-tight" vid="394">요금제</h2>
+                    <p class="text-lg text-gray-600" vid="395">외주 비용의 <span class="text-cyan font-bold" vid="396">3%</span>로 시작하세요</p>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-8 items-center max-w-6xl mx-auto" vid="397">
+                    
+                    <div class="bg-white rounded-[2rem] p-10 border border-gray-100 shadow-sm flex flex-col h-full relative z-0" vid="398">
+                        <h3 class="text-2xl font-bold text-navy mb-2 flex items-baseline gap-2" vid="399">스타터 <span class="text-sm font-normal text-gray-400 inter" vid="400">(Starter)</span></h3>
+                        <div class="text-4xl font-black text-navy mb-4 inter tracking-tight flex items-end" vid="401">
+                            ₩49,000<span class="text-base font-normal text-gray-500 ml-1 mb-1" vid="402">/월</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-8 pb-8 border-b border-gray-100" vid="403">대상: 예비/초기 창업자</p>
+                        
+                        <ul class="space-y-4 mb-10 flex-1" vid="404">
+                            <li class="flex items-center gap-3 text-gray-700" vid="405"><i class="ph-fill ph-check-circle text-cyan text-xl" vid="406"></i> AI 매칭 (Top 10)</li>
+                            <li class="flex items-center gap-3 text-gray-700" vid="407"><i class="ph-fill ph-check-circle text-cyan text-xl" vid="408"></i> 기본 시뮬레이션</li>
+                            <li class="flex items-center gap-3 text-gray-700" vid="409"><i class="ph-fill ph-check-circle text-cyan text-xl" vid="410"></i> 마감 알림</li>
+                        </ul>
+                        
+                        <button class="w-full py-4 rounded-xl border border-gray-200 text-gray-700 font-bold hover:bg-gray-50 transition-colors" vid="411">
+                            무료 체험 시작
+                        </button>
+                    </div>
+
+                    
+                    <div class="bg-white rounded-[2rem] p-10 border-2 border-cyan shadow-xl flex flex-col h-full relative z-10 lg:scale-105" vid="412">
+                        <div class="absolute top-0 right-6 translate-y-[-50%] bg-cyan text-white text-sm font-bold px-4 py-1.5 rounded-full flex items-center gap-1 shadow-md" vid="413">
+                            <i class="ph-fill ph-star" vid="414"></i> 가장 인기
+                        </div>
+                        
+                        <h3 class="text-2xl font-bold text-navy mb-2 flex items-baseline gap-2" vid="415">프로 <span class="text-sm font-normal text-gray-400 inter" vid="416">(Pro)</span></h3>
+                        <div class="text-4xl font-black text-navy mb-4 inter tracking-tight flex items-end" vid="417">
+                            ₩99,000<span class="text-base font-normal text-gray-500 ml-1 mb-1" vid="418">/월</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-6 pb-6 border-b border-gray-100" vid="419">대상: 도약기 창업자 &amp; 재창업자</p>
+                        
+                        <div class="bg-gray-50 rounded-xl p-4 mb-8 border border-gray-100" vid="420">
+                            <div class="flex justify-between text-xs font-bold mb-2 inter" vid="421">
+                                <span class="text-cyan" vid="422">ESTIMATED ROI</span>
+                                <span class="text-cyan" vid="423">40X+</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2 rounded-full overflow-hidden mb-3" vid="424">
+                                <div class="bg-cyan h-full w-[90%] rounded-full relative" vid="425">
+                                    <div class="absolute right-0 top-0 bottom-0 w-2 bg-white/30 skew-x-[-20deg]" vid="426"></div>
+                                </div>
+                            </div>
+                            <p class="text-xs text-gray-500 italic leading-relaxed" vid="427">
+                                정부지원금 평균 수령액 5,000만 원 대비<br vid="428">비용 투자 대비 40배 이상의 가치
+                            </p>
+                        </div>
+                        
+                        <ul class="space-y-4 mb-10 flex-1" vid="429">
+                            <li class="flex items-center gap-3 text-navy font-bold" vid="430"><i class="ph-fill ph-lightning text-cyan text-xl" vid="431"></i> 무제한 매칭</li>
+                            <li class="flex items-center gap-3 text-navy font-bold" vid="432"><i class="ph-fill ph-lightning text-cyan text-xl" vid="433"></i> 고급 시뮬레이션</li>
+                            <li class="flex items-center gap-3 text-navy font-bold" vid="434"><i class="ph-fill ph-lightning text-cyan text-xl" vid="435"></i> 피닉스 엔진 접근</li>
+                        </ul>
+                        
+                        <button class="w-full py-4 rounded-xl bg-cyan text-white font-bold hover:bg-cyan-hover transition-colors shadow-lg shadow-cyan/30" vid="436">
+                            Pro 시작하기
+                        </button>
+                    </div>
+
+                    
+                    <div class="bg-white rounded-[2rem] p-10 border border-gray-100 shadow-sm flex flex-col h-full relative z-0" vid="437">
+                        <h3 class="text-2xl font-bold text-navy mb-2 flex items-baseline gap-2" vid="438">엔터프라이즈 <span class="text-sm font-normal text-gray-400 inter" vid="439">(Enterprise)</span></h3>
+                        <div class="text-4xl font-black text-navy mb-4 inter tracking-tight flex items-end" vid="440">
+                            ₩5,000만+<span class="text-base font-normal text-gray-500 ml-1 mb-1" vid="441">/연</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-8 pb-8 border-b border-gray-100" vid="442">대상: 정부/대학/금융기관</p>
+                        
+                        <ul class="space-y-4 mb-10 flex-1" vid="443">
+                            <li class="flex items-center gap-3 text-gray-700" vid="444"><i class="ph-fill ph-buildings text-cyan text-xl" vid="445"></i> 전담 PM (Exclusive)</li>
+                            <li class="flex items-center gap-3 text-gray-700" vid="446"><i class="ph-fill ph-buildings text-cyan text-xl" vid="447"></i> 데이터 리포트 &amp; API 통합</li>
+                            <li class="flex items-center gap-3 text-gray-700" vid="448"><i class="ph-fill ph-buildings text-cyan text-xl" vid="449"></i> 맞춤형 대시보드 구축</li>
+                        </ul>
+                        
+                        <button class="w-full py-4 rounded-xl border border-gray-200 text-gray-700 font-bold hover:bg-gray-50 transition-colors" vid="450">
+                            상담 요청
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="testimonials" class="py-24 bg-white relative" vid="451">
+            <div class="max-w-7xl mx-auto px-6" vid="452">
+                <div class="text-center mb-16" vid="453">
+                    <span class="inline-block text-cyan text-sm font-bold tracking-widest uppercase mb-4 inter" vid="454">SUCCESS STORIES</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4" vid="455">이미 많은 창업자들이 증명했습니다</h2>
+                    <p class="text-lg text-gray-500" vid="456">창업서치 AI와 함께 성공적으로 지원금을 확보한 선배 창업자들의 이야기</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-24" vid="457">
+                    
+                    <div class="bg-slate-50 rounded-[2rem] p-8 border border-gray-100 flex flex-col" vid="458">
+                        <div class="flex gap-1 text-cyan mb-6" vid="459">
+                            <i class="ph-fill ph-star" vid="460"></i><i class="ph-fill ph-star" vid="461"></i><i class="ph-fill ph-star" vid="462"></i><i class="ph-fill ph-star" vid="463"></i><i class="ph-fill ph-star" vid="464"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-8 flex-1 relative" vid="465">
+                            "이전에는 매일 아침 K-Startup에 들어가 공고를 확인하는 게 일이었어요. 창업서치 AI를 도입한 후로는 AI가 추천해주는 사업만 검토하고 서류 작성에 시간을 쏟아 디딤돌 사업 1.5억을 확보했습니다."
+                        </p>
+                        <div class="flex items-center gap-4 mt-auto" vid="466">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-lg" vid="467">김</div>
+                            <div vid="468">
+                                <p class="font-bold text-navy" vid="469">김동환 대표</p>
+                                <p class="text-xs text-gray-500" vid="470">(주)데이터솔루션즈 · 1.5억원 확보</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-slate-50 rounded-[2rem] p-8 border border-gray-100 flex flex-col" vid="471">
+                        <div class="flex gap-1 text-cyan mb-6" vid="472">
+                            <i class="ph-fill ph-star" vid="473"></i><i class="ph-fill ph-star" vid="474"></i><i class="ph-fill ph-star" vid="475"></i><i class="ph-fill ph-star" vid="476"></i><i class="ph-fill ph-star" vid="477"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-8 flex-1 relative" vid="478">
+                            "지원 자격이 안 되는 곳에 지원했다가 탈락했던 경험이 많았습니다. AI 예측 시뮬레이터로 '매우 높음'이 나온 사업 3곳에 지원했고, 2곳에서 최종 선정되어 총 3억원의 자금을 마련했습니다."
+                        </p>
+                        <div class="flex items-center gap-4 mt-auto" vid="479">
+                            <div class="w-12 h-12 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold text-lg" vid="480">이</div>
+                            <div vid="481">
+                                <p class="font-bold text-navy" vid="482">이수진 대표</p>
+                                <p class="text-xs text-gray-500" vid="483">에코테크(주) · 3.0억원 확보</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-slate-50 rounded-[2rem] p-8 border border-gray-100 flex flex-col" vid="484">
+                        <div class="flex gap-1 text-cyan mb-6" vid="485">
+                            <i class="ph-fill ph-star" vid="486"></i><i class="ph-fill ph-star" vid="487"></i><i class="ph-fill ph-star" vid="488"></i><i class="ph-fill ph-star" vid="489"></i><i class="ph-fill ph-star" vid="490"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-8 flex-1 relative" vid="491">
+                            "초기 창업자라 어떤 사업이 있는지도 몰랐는데, 사업자 번호만 넣었더니 청년창업사관학교를 추천해주더라고요. 가이드라인 덕분에 사업계획서도 쉽게 써서 단번에 합격했습니다."
+                        </p>
+                        <div class="flex items-center gap-4 mt-auto" vid="492">
+                            <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold text-lg" vid="493">박</div>
+                            <div vid="494">
+                                <p class="font-bold text-navy" vid="495">박지훈 대표</p>
+                                <p class="text-xs text-gray-500" vid="496">크리에이티브랩 · 1.0억원 확보</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section class="py-32 relative overflow-hidden bg-white" vid="497">
+            
+            <div class="absolute inset-0 bg-gradient-to-b from-[#E6FCFA] to-[#CCFBF1] z-0" vid="498"></div>
+            
+            <div class="max-w-4xl mx-auto px-6 relative z-10 text-center flex flex-col items-center" vid="499">
+                
+                <div class="inline-flex items-center gap-2 bg-white px-5 py-2 rounded-full shadow-sm border border-gray-100 mb-8" vid="500">
+                    <span class="text-sm font-bold text-cyan" vid="501">매칭 성공률 92.4% 기록 중</span>
+                </div>
+
+                <h2 class="text-5xl md:text-6xl font-black text-navy mb-8 tracking-tight leading-tight" vid="502">
+                    다음 정부지원금,<br vid="503">
+                    <span class="text-gradient-mint" vid="504">당신이 받을 차례입니다</span>
+                </h2>
+                
+                <p class="text-lg text-gray-600 mb-12 leading-relaxed" vid="505">
+                    더 이상 수천 개의 공고를 뒤지지 마세요. 사업자 등록번호 하나로<br class="hidden md:block" vid="506">
+                    실시간 매칭부터 선정 확률 분석까지 한 번에 끝낼 수 있습니다.
+                </p>
+
+                <button class="bg-cyan hover:bg-cyan-hover text-white text-xl font-bold py-5 px-12 rounded-full flex items-center gap-3 transition-all shadow-xl shadow-cyan/20 mb-4 hover:scale-105" vid="507">
+                    지금 무료 매칭하기
+                    <i class="ph-bold ph-arrow-right" vid="508"></i>
+                </button>
+                <p class="text-sm text-gray-400 mb-20" vid="509">카드 등록 없이 3분 만에 결과를 확인하세요</p>
+
+                
+                <div class="flex flex-col md:flex-row justify-center gap-6 w-full max-w-3xl" vid="510">
+                    <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex-1" vid="511">
+                        <p class="text-xs text-cyan font-bold inter tracking-wider mb-2" vid="512">LIVE DATA</p>
+                        <p class="text-3xl font-black text-navy inter mb-1" vid="513">508개</p>
+                        <p class="text-xs text-gray-500" vid="514">전체 지원 프로그램</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex-1" vid="515">
+                        <p class="text-xs text-cyan font-bold inter tracking-wider mb-2" vid="516">VERIFIED</p>
+                        <p class="text-3xl font-black text-navy inter mb-1" vid="517">111개</p>
+                        <p class="text-xs text-gray-500" vid="518">공공 및 산하기관</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm flex-1" vid="519">
+                        <p class="text-xs text-cyan font-bold inter tracking-wider mb-2" vid="520">TOTAL BUDGET</p>
+                        <p class="text-3xl font-black text-navy inter mb-1" vid="521">3.4조 원</p>
+                        <p class="text-xs text-gray-500" vid="522">2026년 지원 예산</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    
+    <footer class="bg-white py-12 border-t border-gray-100" vid="523">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6" vid="524">
+            <div class="flex items-center gap-2" vid="525">
+                <div class="w-6 h-6 rounded border border-gray-200 flex items-center justify-center text-gray-500" vid="526">
+                    <i class="ph-fill ph-sparkle text-sm" vid="527"></i>
+                </div>
+                <span class="text-gray-500 font-bold text-sm" vid="528">창업서치 AI</span>
+            </div>
+            <p class="text-gray-400 text-sm" vid="529">© 2026 창업서치 AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+</body></html>
